@@ -1,0 +1,26 @@
+{
+  "name": "jaovigo-mobile",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JaoviGo/jaovigo-mobile.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/JaoviGo/jaovigo-mobile/issues"
+  },
+  "homepage": "https://github.com/JaoviGo/jaovigo-mobile#readme",
+  "dependencies": {
+    "@supabase/supabase-js": "^2.76.1",
+    "expo": "^54.0.20",
+    "nativewind": "^4.2.1",
+    "react-native": "^0.82.1"
+  }
+}
